@@ -2,3 +2,6 @@ venv/
 __pycache__/
 .env
 *.pyc
+uploads/
+storage/
+**/test_data/resumes/

@@ -1,0 +1,6 @@
+Looking for an entry-level VLSI Physical Design Engineer with knowledge of the ASIC RTL-to-GDSII flow and hands-on training in Cadence Genus, Innovus, Conformal LEC, and Tempus.
+Knowledge of synthesis, floorplanning, placement, CTS, and routing.
+Understanding of STA, setup/hold analysis, and timing closure.
+Exposure to congestion analysis, DRC, and parasitic extraction.
+Basic knowledge of Linux commands and Tcl scripting.
+Qualification: B.Tech/B.E. in ECE, EEE, or related branches.

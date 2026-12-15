@@ -1,0 +1,7 @@
+{
+  "jds": ["jd_python_backend", "jd_frontend", "jd_data_analyst"],
+  "expectations": [
+    {"resume": "r1_tulasi", "jd": "jd_python_backend", "expected": "HIGH", "reason": "Python, SQL, CS degree"},
+    {"resume": "r2_...", "jd": "jd_python_backend", "expected": "LOW", "reason": "..."}
+  ]
+}
